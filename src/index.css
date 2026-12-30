@@ -1,0 +1,17 @@
+button,
+a {
+  font-family: inherit;
+}
+
+a {
+  text-decoration: none;
+}
+
+button {
+  cursor: pointer;
+}
+
+::selection {
+  background: #e8d5c5;
+  color: #302b35;
+}
